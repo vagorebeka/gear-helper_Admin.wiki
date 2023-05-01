@@ -1,5 +1,3 @@
-Welcome to the gear-helper_Admin wiki!
-
 Leírás
 A Gear Helper Admin egy C# frontend alkalmazás, amely a Gear Helper Laravel backend alkalmazásra épül.
 
